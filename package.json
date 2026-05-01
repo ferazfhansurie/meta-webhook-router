@@ -1,0 +1,9 @@
+{
+  "name": "meta-webhook-router",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Routes Meta WhatsApp Cloud API webhooks to the right downstream by phone_number_id.",
+  "engines": {
+    "node": ">=18"
+  }
+}
